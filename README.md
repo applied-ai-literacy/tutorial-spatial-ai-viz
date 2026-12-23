@@ -14,7 +14,7 @@ By the end, you’ll understand how to use Microsoft-first tools to interpret sp
 - Visualize locations, patterns, and clusters in **Power BI Maps**.  
 - Create interactive map layers using **Azure Maps Creator**.  
 - Evaluate and discuss spatial bias, representation, and context.  
-- Record insights and ethical reflections in `/deliverables/REFLECTION.md`.
+- Record insights and ethical reflections in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
 - **Azure Maps Creator** – to create map layers and define geographic boundaries.  
@@ -89,11 +89,11 @@ By the end, you’ll understand how to use Microsoft-first tools to interpret sp
 - **Accessibility issues?** Test with high-contrast mode and adjust color themes as needed.  
 
 ## Deliverable Checklist
-- [x] Structured and validated dataset in Excel.  
-- [x] Map visualization created in Power BI.  
-- [x] Custom layer integrated from Azure Maps Creator.  
-- [x] Ethical and accessible design applied.  
-- [x] Reflection completed in `/deliverables/REFLECTION.md`.  
+- [ ] Structured and validated dataset in Excel.  
+- [ ] Map visualization created in Power BI.  
+- [ ] Custom layer integrated from Azure Maps Creator.  
+- [ ] Ethical and accessible design applied.  
+- [ ] Reflection completed in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
