@@ -1,0 +1,21 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Spatial AI Mapping and Visualization
+description: Plot locations on an interactive map, filter them and look for patterns. You also consider how
+  maps can carry bias, and design yours with cultural context and accessibility in mind.
+topics:
+  - geospatial
+  - ai-practice
+tools:
+  - Azure Maps
+  - Power BI
+  - Excel
+difficulty: Intermediate
+duration: About 90 minutes
+needs: A Microsoft account with access to Power BI and Azure Maps, and a dataset with place names or coordinates.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
