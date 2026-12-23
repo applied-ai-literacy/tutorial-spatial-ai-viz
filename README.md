@@ -8,23 +8,22 @@
 Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
 
 Maps are more than data—they tell stories about place, power, and perspective.  
-This tutorial introduces how to visualize and analyze spatial data using **Azure Maps Creator**, **Power BI Maps**, and **Excel**. You’ll learn to plot locations, explore patterns, and reflect critically on the ethics of spatial representation.  
+This tutorial introduces how to visualize and analyze spatial data using **Power BI**, its **Azure Maps visual**, and **Excel**. You’ll learn to plot locations, explore patterns, and reflect critically on the ethics of spatial representation.  
 By the end, you’ll understand how to use Microsoft-first tools to interpret spatial relationships responsibly—balancing visual clarity with cultural and ethical awareness.
 
 ## What You’ll Learn
 - Import and prepare geospatial data using **Excel**.  
-- Visualize locations, patterns, and clusters in **Power BI Maps**.  
-- Create interactive map layers using **Azure Maps Creator**.  
+- Visualize locations, patterns, and clusters with the **Azure Maps visual** in Power BI.  
+- Add boundaries to your map with a **reference layer**.  
 - Evaluate and discuss spatial bias, representation, and context.  
 - Record insights and ethical reflections in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).
 
 ## Tools You’ll Use
-- **Azure Maps Creator** – to create map layers and define geographic boundaries.  
-- **Power BI Maps Visual** – to explore data interactively and filter spatial relationships.  
+- **Azure Maps visual in Power BI** – to explore data, filter spatial relationships, and add boundaries.  
 - **Excel** – to clean, structure, and geocode datasets before visualization.  
 
 ## Prerequisites
-- A Microsoft account with access to **Power BI** and **Azure Maps**.  
+- A work or school Microsoft account with access to **Power BI**. Personal accounts are not accepted.  
 - A dataset containing geographic coordinates (latitude and longitude) or location names.  
 - Basic familiarity with spreadsheets and map-based visualizations.  
 
@@ -41,12 +40,12 @@ By the end, you’ll understand how to use Microsoft-first tools to interpret sp
 **Validate:** The dataset appears in the *Fields* panel with all columns recognized.
 
 ### Step 3 – Add a Map Visualization  
-**What:** Drag the *Map* visual from the *Visualizations* pane onto your report canvas.  
-**Why:** The Map visual uses Azure Maps integration to display spatial points dynamically.  
-**Validate:** Each record appears as a point on the map.
+**What:** Select the **Azure Maps** visual in the *Visualizations* pane to add it to your report.  
+**Why:** Azure Maps is replacing the older map visuals in Power BI.  
+**Validate:** An empty map appears on your report. You add the points in the next step.
 
 ### Step 4 – Configure Data Fields  
-**What:** Assign `Latitude` and `Longitude` to their respective fields and use `Category` for color coding.  
+**What:** Assign `Latitude` and `Longitude` to their respective fields and drag `Category` to **Legend** for color coding.  
 **Why:** Assigning fields correctly ensures accurate plotting and interpretability.  
 **Validate:** Points appear color-coded by category and correspond to real-world locations.
 
@@ -55,13 +54,13 @@ By the end, you’ll understand how to use Microsoft-first tools to interpret sp
 **Why:** Filters allow you to focus on specific patterns, populations, or timeframes.  
 **Validate:** The map dynamically updates as you adjust filters.
 
-### Step 6 – Create a Custom Map Layer with Azure Maps Creator  
-**What:** In **Azure Maps Creator**, upload a GeoJSON file or shapefile of relevant boundaries (e.g., districts, regions).  
-**Why:** Custom layers provide context and help ground points in geographic structures.  
-**Validate:** The uploaded layer appears as a selectable overlay in Power BI’s map visual.
+### Step 6 – Add Boundaries with a Reference Layer  
+**What:** Select the map, open the **Format** pane, and expand **Reference layer**. Choose **File Upload**, then **Browse**, and select a GeoJSON file or shapefile of relevant boundaries (e.g., districts, regions).  
+**Why:** Boundaries give your points context and help ground them in real places.  
+**Validate:** The boundaries appear on the map with your points.
 
 ### Step 7 – Analyze Spatial Relationships  
-**What:** Use the **Map Visual → Heatmap** or **Filled Map** options to visualize density and clustering.  
+**What:** In the **Format** pane, turn on **Heat map** to show where points cluster. To compare whole regions, use **Filled map**, which needs a column of place names.  
 **Why:** Spatial analysis highlights concentration areas and relationships between variables.  
 **Validate:** Heatmap gradients or filled regions accurately reflect underlying data patterns.
 
@@ -93,7 +92,7 @@ By the end, you’ll understand how to use Microsoft-first tools to interpret sp
 ## Deliverable Checklist
 - [ ] Structured and validated dataset in Excel.  
 - [ ] Map visualization created in Power BI.  
-- [ ] Custom layer integrated from Azure Maps Creator.  
+- [ ] Boundaries added with a reference layer.  
 - [ ] Ethical and accessible design applied.  
 - [ ] Reflection completed in `/deliverables/REFLECTION.md`.  
 
