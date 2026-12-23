@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Maps are more than data—they tell stories about place, power, and perspective.  
 This tutorial introduces how to visualize and analyze spatial data using **Azure Maps Creator**, **Power BI Maps**, and **Excel**. You’ll learn to plot locations, explore patterns, and reflect critically on the ethics of spatial representation.  
 By the end, you’ll understand how to use Microsoft-first tools to interpret spatial relationships responsibly—balancing visual clarity with cultural and ethical awareness.
@@ -95,5 +97,4 @@ By the end, you’ll understand how to use Microsoft-first tools to interpret sp
 - [ ] Ethical and accessible design applied.  
 - [ ] Reflection completed in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
